@@ -10,7 +10,7 @@ import os
 import requests
 import sys
 
-env.hosts = ['smallweb1.openprescribing.net']
+env.hosts = ['smallweb1.ebmdatalab.net']
 env.forward_agent = True
 env.colorize_errors = True
 env.user = 'root'
